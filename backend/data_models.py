@@ -1,7 +1,4 @@
-from dotenv import load_dotenv
 from pydantic import BaseModel, Field
-
-load_dotenv()
 
 class Ingredient(BaseModel):
     name: str
