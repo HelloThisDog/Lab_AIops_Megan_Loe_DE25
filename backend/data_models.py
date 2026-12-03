@@ -14,3 +14,6 @@ class Fridge(BaseModel):
     available_ingredients: list[Ingredient] = Field(description="list of visible ingredients")
     description: str = Field(description="describe the inside of the fridge")
     recipes: list[Recipe] = Field(description="list of all available recipes based on visible ingredients")
+
+class Prompt(BaseModel):
+    prompt: str = Field(description="prompt from user, if empty consider prompt as missing")
