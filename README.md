@@ -1,0 +1,3 @@
+hello welcome to the readme for this project.
+
+so what is this, this project is using an ai model to scan an image of an open fridge to then give the user a recipie using the ingredients available in the fridge. the eda for this project is in the test notebook, model is in its own file with the classes that it is using for the scan and information dump being in the data models, the prompt is in the agents, and the intial api is in its designeted file all in the backend folder, with the frontend folder having the streamlit app.
